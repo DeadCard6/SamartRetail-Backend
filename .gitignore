@@ -1,0 +1,23 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Cache Python
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Archivos pesados — NO subir
+app/best.pt
+app/inventario.db
+inventario.db
+app/*.mp4
+app/*.MOV
+app/*.mov
+
+# Configuración local con rutas absolutas
+app/config.py
+
+# Variables de entorno
+.env
+*.env
